@@ -386,6 +386,12 @@
       "image": "portraits/characters/Nubari.png"
     },
     {
+      "name": "Obael",
+      "type": "character",
+      "faction": "Imperial",
+      "image": "portraits/characters/Obael.png"
+    },
+    {
       "name": "Ragnar",
       "type": "character",
       "faction": "Imperial",
